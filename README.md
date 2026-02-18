@@ -137,3 +137,11 @@ curl -X POST 'http://127.0.0.1:8000/jobs' \
   }'
 ```
 
+## Demo Recording
+
+A demo recording of the Semantic Candidate-Job Matching Engine in action is available at:
+
+https://drive.google.com/drive/folders/1FD1GUwVIAFM_C1-pXqt3b1VAeP9rtKzW?usp=sharing
+
+This folder contains public access links to view the demo and understand how the semantic matching works in practice.
+
