@@ -1,0 +1,128 @@
+{
+  "info": {
+    "name": "Semantic Candidate-Job Matching Engine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "API collection for candidate/job creation and semantic matching."
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "job_id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Candidate - ICU Nurse",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Anika Sharma\",\n  \"skill_description\": \"ICU nurse with German A2 certification and 5 years emergency care\",\n  \"experience\": 5,\n  \"location\": \"India\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/candidates",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "candidates"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Candidate - Electrician",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Rahul Singh\",\n  \"skill_description\": \"Industrial electrician focused on high-voltage maintenance\",\n  \"experience\": 6,\n  \"location\": \"India\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/candidates",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "candidates"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Job",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Critical Care Nurse\",\n  \"country\": \"Germany\",\n  \"description\": \"Looking for ICU nurse in Germany with basic German communication skills\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/jobs",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "jobs"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Match Candidates For Job",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/jobs/{{job_id}}/match",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "jobs",
+            "{{job_id}}",
+            "match"
+          ]
+        }
+      }
+    }
+  ]
+}
